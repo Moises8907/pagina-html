@@ -1,0 +1,102 @@
+:root {
+  --bg: #050608;
+  --bg-card: #101318;
+  --accent: #36d399;
+  --text-main: #f5f5f5;
+  --text-muted: #a3a3a3;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text-main);
+}
+
+.header {
+  background-color: var(--bg-card);
+  padding: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-area h1 {
+  color: var(--accent);
+  font-size: 1.2rem;
+}
+
+.nav a {
+  margin-right: 1rem;
+  text-decoration: none;
+  color: var(--text-muted);
+}
+
+.nav a:hover {
+  color: var(--accent);
+}
+
+.btn-contacto {
+  background-color: var(--accent);
+  color: #071011;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+}
+
+.section {
+  padding: 2rem 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.img-section {
+  width: 100%;
+  max-height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.img-card {
+  width: 100%;
+  max-height: 110px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 0.8rem;
+}
+
+.seguro-card,
+.testimonio-card,
+.seguro-listado,
+.caso-card,
+#contact-form {
+  background-color: var(--bg-card);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 1rem;
+  margin-top: 1rem;
+  border-radius: 0.5rem;
+}
+
+button {
+  background-color: var(--accent);
+  color: #071011;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2bbf8f;
+}
+
+footer {
+  background-color: var(--bg-card);
+  text-align: center;
+  padding: 1rem;
+  color: var(--text-muted);
+}
